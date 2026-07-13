@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta name="Keywords" content="Chef55 - more description" />
+    <meta name="description" content="Chef55 - more description" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Chef55</title>
+    <link rel="icon" type="image/png" href="images/icon.png" />
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" type="text/css" href="css/font-awesome.min.css" />
+    <link rel="stylesheet" href="css/jquery.rateyo.min.css" />
+    <link rel="stylesheet" type="text/css" href="css/swiper.css" />
+    <link rel="stylesheet" type="text/css" href="css/owl.carousel.min.css" />
+    <link rel="stylesheet" href="css/darkbox.css">
+    <link href="https://fonts.googleapis.com/css?family=Poppins&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Cairo|Lobster&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Cairo&display=swap" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="css/style.css" />
+</head>
+
+<body style="background-color: #FFF;">
+    <div class="row">
+        <nav class="navbar navbar-expand-lg fixed-top navbar-light shadow-sm">
+            <div class="col-lg-3">
+                <a href="#" class="navbar-brand">
+                    <img class="LogoShape" src="images/Chef55_logo.png" alt="">
+                    <img class="LogoTitle" src="images/Chef55_label.png" alt="">
+                </a>
+                <i class="fa fa-search Search_Icon formobile" data-toggle="modal" data-target="#SearchModel"
+                    aria-hidden="true"></i>
+            </div>
+
+            <button class="navbar-toggler collapsed" type="button" data-toggle="collapse" data-target="#navbarContent"
+                aria-controls="navbars" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="mx-2 close"><i class="fa fa-times"></i></span>
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="col-lg-7">
+                <div id="navbarContent" class="collapse navbar-collapse">
+                    <ul class="navbar-nav">
+                        <li class="nav-item"><a href="#" class="nav-link active">Home</a></li>
+                        <li class="nav-item"><a href="#" class="nav-link">Dishes</a></li>
+                        <li class="nav-item"><a href="#" class="nav-link">Chefs</a></li>
+                        <li class="nav-item"><a href="#" class="nav-link">Exclusive</a></li>
+                        <li class="nav-item"><a href="#" class="nav-link">Cheff55 tv</a></li>
+                        <li class="nav-item"><a href="#" class="nav-link">Suppliers</a></li>
+                        <li class="formobile nav-item">
+                            <a href="#" class="nav-link"><i class="fa fa-user" aria-hidden="true"></i> My
+                                Account</a>
+                        </li>
+                        <li class="formobile nav-item">
+                            <a href="#" class="nav-link">
+                                <i class="fa fa-shopping-cart" aria-hidden="true"></i> Shopping Cart
+                            </a>
+                        </li>
+                        <li class="nav-item"><a href="#" class="Arabic nav-link">عربي</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="col-lg-2">
+                <div class="links">
+                    <ul>
+                        <li>
+                            <a href="javascript:void(0)">
+                                <i id="SearchHeader" class="fa fa-search" aria-hidden="true"></i>
+                            </a>
+                        </li>
+                        <li>
+                            <a data-toggle="tooltip" title="ShoppingCart" data-placement="bottom" href="#">
+                                <div class="CartNumber"></div>
+                                <i class="fa fa-shopping-cart" aria-hidden="true"></i>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" data-toggle="tooltip" title="My Account" data-placement="bottom">
+                                <i class="fa fa-user" aria-hidden="true"></i>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="search-box">
+                <form action="">
+                    <i class="fa fa-search" aria-hidden="true"></i>
+                    <input type="text" class="form-control" placeholder="Search...">
+                    <button type="submit" class="searchBtn">Search</button>
+                </form>
+            </div>
+
+        </nav>
+    </div>
+    <!-- End navbar -->
+
+    <!-- Start Shoppingcart -->
+    <div id="ShoppingCart">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-8 col-12 mx-auto">
+                    <div class="section_header text-center">
+                        <h2 class="section-title">Shopping Cart</h2>
+                        <div class="line">
+                            <span></span>
+                        </div>
+                    </div>
+
+                    <!-- ............Product............. -->
+                    <div class="shopping-cart">
+
+                        <!-- Product #1 -->
+                        <div class="item" id="item1">
+
+                            <div class="image">
+                                <img src="images/shoppingcart_product.png" alt="" />
+                            </div>
+
+                            <div class="description">
+                                <span>Fresh Muradabadi Cheken</span>
+                            </div>
+
+                            <div class="quantity">
+                                <button class="minus-btn" type="button" name="button">
+                                    <img src="images/minus.svg" alt="" />
+                                </button>
+                                <input type="text" name="name" value="1">
+                                <button class="plus-btn" type="button" name="button">
+                                    <img src="images/plus.svg" alt="" />
+                                </button>
+
+                            </div>
+
+                            <div class="total-price">4300 KD</div>
+
+                            <div class="buttons">
+                                <span class="delete-btn" id="delete-btn1"></span>
+                                <!-- <span class="like-btn is-active"></span> -->
+                            </div>
+                        </div>
+
+
+                        <!-- Product #2 -->
+                        <div class="item" id="item2">
+
+                            <div class="image">
+                                <img src="images/shoppingcart_product.png" alt="" />
+                            </div>
+
+                            <div class="description">
+                                <span>Fresh Muradabadi Cheken</span>
+                            </div>
+
+                            <div class="quantity">
+                                <button class="minus-btn" type="button" name="button">
+                                    <img src="images/minus.svg" alt="" />
+                                </button>
+                                <input type="text" name="name" value="1">
+                                <button class="plus-btn" type="button" name="button">
+                                    <img src="images/plus.svg" alt="" />
+                                </button>
+                            </div>
+
+                            <div class="total-price">4300 KD</div>
+
+                            <div class="buttons">
+                                <span class="delete-btn" id="delete-btn2"></span>
+                                <!-- <span class="like-btn is-active"></span> -->
+                            </div>
+                        </div>
+
+
+                        <!-- Product #3 -->
+                        <div class="item" id="item3">
+
+                            <div class="image">
+                                <img src="images/shoppingcart_product.png" alt="" />
+                            </div>
+
+                            <div class="description">
+                                <span>Fresh Muradabadi Cheken</span>
+                            </div>
+
+                            <div class="quantity">
+                                <button class="minus-btn" type="button" name="button">
+                                    <img src="images/minus.svg" alt="" />
+                                </button>
+                                <input type="text" name="name" value="1">
+                                <button class="plus-btn" type="button" name="button">
+                                    <img src="images/plus.svg" alt="" />
+                                </button>
+                            </div>
+
+                            <div class="total-price">4300 KD</div>
+
+                            <div class="buttons">
+                                <span class="delete-btn" id="delete-btn3"></span>
+                                <!-- <span class="like-btn is-active"></span> -->
+                            </div>
+
+                        </div>
+
+
+
+                        <!-- Product #4 -->
+                        <div class="item" id="item4">
+
+                            <div class="image">
+                                <img src="images/shoppingcart_product.png" alt="" />
+                            </div>
+
+                            <div class="description">
+                                <span>Fresh Muradabadi Cheken</span>
+                            </div>
+
+                            <div class="quantity">
+                                <button class="minus-btn" type="button" name="button">
+                                    <img src="images/minus.svg" alt="" />
+                                </button>
+                                <input type="text" name="name" value="1">
+                                <button class="plus-btn" type="button" name="button">
+                                    <img src="images/plus.svg" alt="" />
+                                </button>
+                            </div>
+
+                            <div class="total-price">4300 KD</div>
+
+                            <div class="buttons">
+                                <span class="delete-btn" id="delete-btn4"></span>
+                                <!-- <span class="like-btn is-active"></span> -->
+                            </div>
+                        </div>
+
+
+                    </div>
+                    <!-- ............Product................ -->
+
+                    <div class="checkout">
+                        <div class="left">
+                            <ul>
+                                <li><span class="total_title">Total Price: </span><span class="priceOftotal">45300
+                                        KD</span></li>
+                                <li><a href="#" target="_blank"><button>Continue Shopping</button></a> </li>
+                            </ul>
+                        </div>
+                        <div class="right">
+                            <a href="#" target="_blank"><button>Checkout</button></a>
+                        </div>
+                    </div>
+
+                </div>
+              
+            </div>
+        </div>
+    </div>
+    <!-- End Shoppingcart -->
+
+    <!-- Start Footer -->
+    <footer class="footer">
+        <div class="container">
+
+            <div class="row">
+
+                <div class="col-md-3 col-sm-6 col-12">
+                    <ul class="list-unstyled footer_list">
+                        <li class="widget-container widget_nav_menu">
+                            <h1 class="title-widget">Information</h1>
+                            <ul>
+                                <li><a href="#">Sitemap</a></li>
+                                <li><a href="#">About us</a></li>
+                                <li><a href="#">Shipping & returns</a></li>
+                                <li><a href="#">Privacy notice</a></li>
+                                <li><a href="#">Conditions of Use</a></li>
+                                <li><a href="#">Contact us</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="col-md-3 col-sm-6 col-12">
+                    <ul class="list-unstyled footer_list">
+                        <li class="widget-container widget_nav_menu">
+                            <h1 class="title-widget">Customer service</h1>
+                            <ul>
+                                <li><a href="#">Search</a></li>
+                                <li><a href="#">News</a></li>
+                                <li><a href="#">Blog</a></li>
+                                <li><a href="#">Recently viewed products</a></li>
+                                <li><a href="#">Compare products list</a></li>
+                                <li><a href="#">New products</a></li>
+                                <li><a href="#">Events</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="col-md-3 col-sm-6 col-12">
+                    <ul class="list-unstyled footer_list">
+                        <li class="widget-container widget_nav_menu">
+                            <h1 class="title-widget">My account</h1>
+                            <ul>
+                                <li><a href="#">Account</a></li>
+                                <li><a href="#">My Orders</a></li>
+                                <li><a href="#">Addresses</a></li>
+                                <li><a href="#">Cart</a></li>
+                                <li><a href="#">Apply for vendor account</a></li>
+                                <li><a href="#">Events</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="col-md-3 col-sm-6 col-12">
+                    <ul class="list-unstyled footer_list">
+                        <li class="widget-container widget_nav_menu">
+                            <h1 class="title-widget">Chef 55</h1>
+                            <ul>
+                                <li>Check our application</li>
+                                <li>
+                                    <div class="row">
+                                        <div class="col-6">
+                                            <img class="FooterLogo" src="images/footerLogo.png" alt="">
+                                        </div>
+                                        <div class="col-6 MTFooterStore">
+                                            <div class="row">
+                                                <div class="col-12">
+                                                    <a href="#"><img src="images/apple-app-store.png" alt=""></a>
+                                                </div>
+                                                <div class="col-12">
+                                                    <a href="#"><img src="images/google-play.png" alt=""></a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+
+
+
+            </div>
+
+
+
+
+
+        </div>
+    </footer>
+
+    <div class="footer-bottom">
+        <div class="container">
+            <div class="row">
+
+                <div class="col-md-4 col-12">
+                    <div class="language">
+                        <p>Copyright © Chef 55, 2020</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4 col-12">
+                    <div class="social">
+                        <ul>
+                            <li><a href="#"><i class="fa fa-twitter" aria-hidden="true"></i></a></li>
+                            <li><a href="#"><i class="fa fa-facebook" aria-hidden="true"></i></a></li>
+                            <li><a href="#"><i class="fa fa-instagram" aria-hidden="true"></i></a></li>
+                            <li><a href="#"><i class="fa fa-youtube-play" aria-hidden="true"></i></a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-md-4 col-12">
+                    <div class="copyright">
+                        <p>Developed by <a href="#"><img src="images/HardTask_logo.png" alt=""></a></p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <!-- End Footer -->
+
+    <!-- Start Scroll To Top  -->
+    <div class="scroll_top">
+        <i class="fa fa-angle-up" aria-hidden="true"></i>
+    </div>
+    <!-- End Scroll To Top -->
+
+    <div class="modal fade" id="SearchModel" tabindex="-1" role="dialog" aria-labelledby="exampleModalCenterTitle"
+        aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered" role="document">
+            <div class="modal-content SearchModelContent">
+                <form action="">
+                    <div class="search_box_popup">
+                        <input class="search_input" type="search" placeholder="Search..." />
+                        <input class="search_btn" type="submit" value="Search" />
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/jquery-3.3.1.min.js"></script>
+    <script src="js/popper.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/jquery.rateyo.min.js"></script>
+    <script src="js/swiper.js"></script>
+    <script src="js/owl.carousel.min.js"></script>
+    <script src="js/darkbox.js"></script>
+    <script src="js/script.js"></script>
+    <script>
+
+        $('#delete-btn1').on('click', function () {
+            $('#item1').css('display', 'none');
+        });
+        $('#delete-btn2').on('click', function () {
+            $('#item2').css('display', 'none');
+        });
+        $('#delete-btn3').on('click', function () {
+            $('#item3').css('display', 'none');
+        });
+        $('#delete-btn4').on('click', function () {
+            $('#item4').css('display', 'none');
+        });
+
+    </script>
+</body>
+
+</html>
